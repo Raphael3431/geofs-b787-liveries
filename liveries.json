@@ -1,1 +1,25 @@
-
+{
+  "name": "B787-9 Airlines",
+  "color": "#ffffff",
+  "bgcolor": "#003366",
+  "aircrafts": {
+    "IDENTIFIANT_B787": {
+      "liveries": [
+        {
+          "name": "Air France",
+          "credits": "Custom",
+          "texture": [
+            "URL_TEXTURE_AIR_FRANCE"
+          ]
+        },
+        {
+          "name": "British Airways",
+          "credits": "Custom",
+          "texture": [
+            "URL_TEXTURE_BA"
+          ]
+        }
+      ]
+    }
+  }
+}
