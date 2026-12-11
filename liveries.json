@@ -4,7 +4,12 @@
   "bgcolor": "#003366",
   "aircrafts": {
     "Boeing 787-10 Dreamliner (ANA)_427352_3575": {
-      "liveries": [],
+      "liveries": [
+        {
+          "name": "Air France",
+          "texture": "https://raw.githubusercontent.com/TON-PSEUDO/geofs-b787-liveries/main/Air_France_B787-10_texture.png"
+        }
+      ],
       "labels": [
         "Texture"
       ],
